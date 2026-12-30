@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../HelloFresh"
+		},
+		{
+			"name": "Hello Fresh",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
