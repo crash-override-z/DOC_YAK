@@ -88,7 +88,7 @@ static void CropPdf(string inputPath, string outputPath)
 
         temporaryOutputPng = Path.Combine(
             Path.GetTempPath(),
-            $"HelloFresh-{Guid.NewGuid():N}.png");
+            $"DOC_YAK-{Guid.NewGuid():N}.png");
         image.SaveAsPng(temporaryOutputPng);
         int outputDpi = (int)Math.Round(image.Width * 25.4 / 80);
         string dpiValue = outputDpi.ToString(CultureInfo.InvariantCulture);
@@ -171,7 +171,7 @@ static string RenderPdfWithSips(string pdfPath)
 {
     string outputPath = Path.Combine(
         Path.GetTempPath(),
-        $"HelloFresh-{Guid.NewGuid():N}.png");
+        $"DOC_YAK-{Guid.NewGuid():N}.png");
 
     try
     {
